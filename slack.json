@@ -793,6 +793,10 @@
       "slack": "iamabotuser"
     },
     {
+      "github": "github-actions[bot]",
+      "slack": "iamabotuser"
+    },
+    {
       "github": "renovate[bot]",
       "slack": "iamabotuser"
     },
