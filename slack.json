@@ -794,6 +794,10 @@
       "slack": "iamabotuser"
     },
     {
+      "github": "github-actions[bot]",
+      "slack": "iamabotuser"
+    },
+    {
       "github": "renovate[bot]",
       "slack": "iamabotuser"
     },
@@ -4552,6 +4556,10 @@
     {
       "github": "srivanimuddineni",
       "slack": "U02SZ4YJC81"
+    },
+    {
+      "github": "CiaranHmcts",
+      "slack": "U0CNA7LL8CF"
     },
     {
       "github": "ferdicocelli",
