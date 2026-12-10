@@ -11,7 +11,6 @@
     {
       "github": "venkata999",
       "slack": "U0A7E5RAYJV"
-      
     },
     {
       "github": "Arunroy2214",
@@ -4081,7 +4080,7 @@
       "github": "Abhivan",
       "slack": "U022F4UBK4M"
     },
-     {
+    {
       "github": "Nitu-Git-mac",
       "slack": "U09EBL2T3NW"
     },
@@ -4095,7 +4094,7 @@
     },
     {
       "github": "JustGC-01",
-      "slack":"U09NQDTA6KD"
+      "slack": "U09NQDTA6KD"
     },
     {
       "github": "mfshabbir",
@@ -4103,19 +4102,19 @@
     },
     {
       "github": "maddalihari",
-      "slack":"U0A6US4ARQB"
-    },    
+      "slack": "U0A6US4ARQB"
+    },
     {
       "github": "balajisridharanhmcts",
-      "slack":"U098YNLCFKP"
+      "slack": "U098YNLCFKP"
     },
     {
       "github": "JasonPittockHMCTS",
-      "slack":"U0A3VS5FQSW"
+      "slack": "U0A3VS5FQSW"
     },
     {
       "github": "SachinPNaikHMCTS",
-      "slack":"U0A7NQ62TQ8"
+      "slack": "U0A7NQ62TQ8"
     },
     {
       "github": "MiddlehurstBen",
@@ -4158,12 +4157,12 @@
       "slack": "U08PT2P1Z7A"
     },
     {
-    "github": "rameshpydi1",
-    "slack": "U0A25LV2HJ5"
+      "github": "rameshpydi1",
+      "slack": "U0A25LV2HJ5"
     },
     {
-    "github": "chrisbellingham1-hmcts",
-    "slack": "U0A187BSSG5"
+      "github": "chrisbellingham1-hmcts",
+      "slack": "U0A187BSSG5"
     },
     {
       "github": "udaydenduluri23",
@@ -4328,18 +4327,18 @@
     {
       "github": "AyaneHMCTS",
       "slack": "U0AST0CEEHY"
-    }, 
-    { 
+    },
+    {
       "github": "sk-karimi1",
-      "slack": "U0B6JH6K63W" 
-    }, 
-    { 
+      "slack": "U0B6JH6K63W"
+    },
+    {
       "github": "jonathanditcher-solirius",
-      "slack": "U0B6J0S9VMJ" 
-    }, 
-    { 
+      "slack": "U0B6J0S9VMJ"
+    },
+    {
       "github": "shazanm-soli",
-      "slack": "U0B82G3T10X" 
+      "slack": "U0B82G3T10X"
     },
     {
       "github": "mihaithmcts",
@@ -4360,7 +4359,7 @@
     {
       "github": "stantb",
       "slack": "U0BD8H7TR35"
-    }, 
+    },
     {
       "github": "TimDanielsCQI",
       "slack": "U0ASNN0BS3X"
@@ -4469,7 +4468,7 @@
       "github": "SPattnaikS",
       "slack": "U0BN3EF5YKV"
     },
-    { 
+    {
       "github": "ChrisWCGI",
       "slack": "U04NS0WKVUM"
     },
@@ -4528,7 +4527,7 @@
     {
       "github": "rafalam1",
       "slack": "U0CA692NBN3"
-    }, 
+    },
     {
       "github": "cgi-sam",
       "slack": "U0CD9UWHUHJ"
@@ -4570,12 +4569,16 @@
       "slack": "U0CMJA9QUT1"
     },
     {
-    "github": "Tom-HMCTS",
+      "github": "Tom-HMCTS",
       "slack": "U06RBDG86G4"
     },
     {
       "github": "gpeddapothuhmcts",
       "slack": "U0CCRPRKDK8"
+    },
+    {
+      "github": "samlawal",
+      "slack": "U0CE5414Z3K"
     }
   ]
 }
